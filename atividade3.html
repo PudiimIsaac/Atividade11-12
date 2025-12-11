@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasks</title>
+    <link rel="stylesheet" href="styles2.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Task Manager</h1>
+            <div class="input-area">
+                <input type="text" id="new-task-input" placeholder="Type your task here">
+                <button id="add-task-btn">Add</button>
+            </div>
+        </header>
+
+        <section class="filters">
+            <button id="filter-all" class="active" onclick="filterTasks('all')">All</button>
+            <button id="filter-pending" onclick="filterTasks('pending')">Pending</button>
+            <button id="filter-completed" onclick="filterTasks('completed')">Concluded</button>
+        </section>
+
+        <main>
+
+            <ul id="task-list">
+
+
+                <li class="todo-item pending" data-id="1">
+                    <input type="checkbox" onchange="toggleComplete(1)" title="Mark task as complete">
+                    <span>Task text</span>
+                    <button class="edit-btn" onclick="editTask(1)">Edit</button>
+                    <button class="delete-btn" onclick="deleteTask(1)">Delete</button>
+                </li>
+
+            </ul>
+        </main>
+
+        <footer>
+            <span id="pending-tasks-counter">0 pending tasks</span>
+            <button id="clear-completed-btn" onclick="clearCompletedTasks()">Clear completed</button>
+        </footer>
+    </div>
+
+    <script src="script2.js"></script>
+</body>
+
+</html>
